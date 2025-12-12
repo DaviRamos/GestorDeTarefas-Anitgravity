@@ -1,0 +1,89 @@
+O GestorDeTarefa - Walkthrough
+This application is a Kanban-style task manager built with React, Vite, Tailwind CSS, and .NET 10 Web API.
+
+Prerequisites
+.NET 10 SDK (or compatible)
+Node.js & npm
+Docker (for PostgreSQL)
+Setup & Running
+1. Database (PostgreSQL)
+Start the PostgreSQL container:
+
+docker run -d --name gestor-postgres -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=gestor_de_tarefa -p 5432:5432 postgres
+Note: The application is configured to connect to localhost:5432 with user postgres and password postgres.
+
+2. Backend API
+Navigate to the backend directory and run the application:
+
+cd backend/GestorDeTarefa.API
+dotnet run
+The API will start on http://localhost:5073 (HTTP). Note: Database migrations and a default Board (Default Board) have been applied automatically.
+
+3. Frontend
+Open a new terminal, navigate to the frontend directory, install dependencies, and start the dev server:
+
+cd frontend
+npm install
+npm run dev
+Open your browser at the URL shown (usually http://localhost:5173).
+
+Features Implemented
+Board View: Drag and drop tasks between sections.
+Sections: Create and delete sections.
+Tasks: Create, move, and delete tasks.
+Architecture: Clean Architecture on Backend (Domain, Application, Infrastructure) + React Component-Hooks pattern on Frontend.
+
+
+O GestorDeTarefa - Walkthrough
+This application is a Kanban-style task manager built with React, Vite, Tailwind CSS, and .NET 10 Web API.
+
+Prerequisites
+.NET 10 SDK (or compatible)
+Node.js & npm
+Docker (for PostgreSQL)
+Setup & Running
+1. Database (PostgreSQL)
+Start the PostgreSQL container:
+
+docker run -d --name gestor-postgres -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=gestor_de_tarefa -p 5432:5432 postgres
+Note: The application is configured to connect to localhost:5432 with user postgres and password postgres.
+
+2. Backend API
+Navigate to the backend directory and run the application:
+
+cd backend/GestorDeTarefa.API
+dotnet run
+The API will start on http://localhost:5073 (HTTP). Note: Database migrations and a default Board (Default Board) have been applied automatically.
+
+3. Frontend
+Open a new terminal, navigate to the frontend directory, install dependencies, and start the dev server:
+
+cd frontend
+npm install
+npm run dev
+Open your browser at the URL shown (usually http://localhost:5173).
+
+Features Implemented
+Board View: Drag and drop tasks between sections.
+Sections: Create and delete sections.
+Tasks: Create, move, and delete tasks.
+Architecture: Clean Architecture on Backend (Domain, Application, Infrastructure) + React Component-Hooks pattern on Frontend.
+
+# Task List: O GestorDeTarefa
+- [/] Project Initialization & Restructuring <!-- id: 0 -->
+  - [x] Inspect and restructure current directory (move frontend to /frontend) <!-- id: 1 -->
+    - [x] Initialize Backend solution (.NET Web API) in /backend <!-- id: 2 -->
+    - [x] Configure Database Connection (PostgreSQL) <!-- id: 3 -->
+- [/] Backend Implementation <!-- id: 4 -->
+  - [x] Create Core Layers (Domain, Application, Infrastructure) <!-- id: 5 -->
+  - [x] Implement Sections API (CRUD) <!-- id: 6 -->
+  - [x] Implement Tasks API (CRUD + Move) <!-- id: 7 -->
+  - [x] Configure EF Core & Migrations <!-- id: 8 -->
+- [x] Frontend Implementation <!-- id: 9 -->
+    - [x] Setup Tailwind CSS & Design System <!-- id: 10 -->
+    - [x] Implement API Client (Axios) <!-- id: 11 -->
+    - [x] Create Board/Kanban View (Drag & Drop) <!-- id: 12 -->
+    - [x] Task & Section Management Components <!-- id: 13 -->
+- [/] Integration & Verification <!-- id: 14 -->
+    - [/] Verify End-to-End Task Flow <!-- id: 15 -->
+  - [ ] Check Performance & Responsiveness <!-- id: 16 -->
